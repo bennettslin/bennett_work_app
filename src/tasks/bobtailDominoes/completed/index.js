@@ -1,6 +1,6 @@
 export default [
     {
-        taskName: `initial work`,
+        taskName: `Initial work.`,
         workedHours: 50,
     },
 ]
