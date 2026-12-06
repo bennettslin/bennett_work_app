@@ -5,7 +5,7 @@ export default [
     },
     {
         taskName: `New content.`,
-        workedHours: 10456,
+        workedHours: 10576,
     },
     {
         taskName: `BYCombo demo page`,

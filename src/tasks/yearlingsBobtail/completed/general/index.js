@@ -4,6 +4,10 @@ export default [
         workedHours: 64,
     },
     {
+        taskName: `Wrap up Illustrator work.`,
+        workedHours: 120,
+    },
+    {
         taskName: `More annotation edits.`,
         workedHours: 1042,
     },
