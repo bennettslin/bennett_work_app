@@ -48,8 +48,8 @@
     "gatsby-plugin-react-helmet": "^4.13.0",
     "gatsby-plugin-remove-trailing-slashes": "^3.12.0",
     "gatsby-plugin-sass": "^4.12.0",
-    "jsdom": "^16.7.0",
+    "jsdom": "^31.0.1",
     "sass": "^1.38.0",
-    "webpack": "^5.51.1"
+    "webpack": "^5.104.1"
   }
 }
